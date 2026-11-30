@@ -18,6 +18,16 @@
 
 The movie is never uploaded to a server. The page uses the browser's File API to play the file straight from your disk, so the site is just static HTML/CSS/JS hosted on GitHub Pages. The home page explains how it works; choosing or dropping a video switches the same page into the player.
 
+## See it in action
+
+<p align="center">
+  <a href="media/cinetab-reel.mp4"><img src="media/cinetab-reel.jpg" alt="CineTab feature reel: movies from your computer, YouTube videos, playlists and YouTube Music, watched together in sync" width="240"></a>
+  &nbsp;&nbsp;
+  <a href="media/cinetab-launch.mp4"><img src="media/cinetab-launch.jpg" alt="CineTab launch video" width="240"></a>
+</p>
+
+<p align="center"><sub><b>Feature reel</b> (49 s): movies, YouTube and YouTube Music together, rooms, phone and PC &nbsp;·&nbsp; <b>Launch video</b> (20 s). Click a picture to play the video.</sub></p>
+
 ## Watch together in a CineTab room
 
 1. Click **Watch together → Create a room** (or **Create a room** on the home page) and open a movie.
@@ -179,6 +189,7 @@ For a source map and implementation guide covering playback paths, responsive pl
 | `package.json`, `CHANGELOG.md` | Version number and release history |
 | `.github/workflows/release.yml` | Publishes a GitHub Release for each version tag |
 | `robots.txt`, `sitemap.xml`, `og-image.png`, `manifest.webmanifest`, `404.html` | Search engines, link previews, install as an app, missing pages |
+| `media/` | Feature reel and launch video (MP4) with their poster images, shown in this README |
 
 ## Run locally
 
