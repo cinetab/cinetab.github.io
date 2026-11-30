@@ -21,10 +21,10 @@ The movie is never uploaded to a server. The page uses the browser's File API to
 ## See it in action
 
 <p align="center">
-  <a href="media/cinetab-reel.mp4"><img src="media/cinetab-reel.jpg" alt="CineTab feature reel: movies from your computer, YouTube videos, playlists and YouTube Music, watched together in sync" width="260"></a>
+  <a href="media/cinetab-reel.mp4"><img src="media/cinetab-reel.webp" alt="CineTab feature reel: movies from your computer, YouTube videos, playlists and YouTube Music, watched together in sync" width="300"></a>
 </p>
 
-<p align="center"><sub><b>Feature reel</b> (49 s): movies, YouTube and YouTube Music together, private rooms, phone and PC. Click the picture to play the video.</sub></p>
+<p align="center"><sub><b>Feature reel</b> (49 s): movies, YouTube and YouTube Music together, private rooms, phone and PC. The preview plays without sound; click it to watch the full video with voice-over.</sub></p>
 
 ## Watch together in a CineTab room
 
@@ -187,7 +187,7 @@ For a source map and implementation guide covering playback paths, responsive pl
 | `package.json`, `CHANGELOG.md` | Version number and release history |
 | `.github/workflows/release.yml` | Publishes a GitHub Release for each version tag |
 | `robots.txt`, `sitemap.xml`, `og-image.png`, `manifest.webmanifest`, `404.html` | Search engines, link previews, install as an app, missing pages |
-| `media/` | Feature reel (MP4) and its poster image, shown in this README |
+| `media/` | Feature reel (MP4) and its silent animated preview (WebP), shown in this README |
 
 ## Run locally
 
