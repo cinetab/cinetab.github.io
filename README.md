@@ -21,12 +21,10 @@ The movie is never uploaded to a server. The page uses the browser's File API to
 ## See it in action
 
 <p align="center">
-  <a href="media/cinetab-reel.mp4"><img src="media/cinetab-reel.jpg" alt="CineTab feature reel: movies from your computer, YouTube videos, playlists and YouTube Music, watched together in sync" width="240"></a>
-  &nbsp;&nbsp;
-  <a href="media/cinetab-launch.mp4"><img src="media/cinetab-launch.jpg" alt="CineTab launch video" width="240"></a>
+  <a href="media/cinetab-reel.mp4"><img src="media/cinetab-reel.jpg" alt="CineTab feature reel: movies from your computer, YouTube videos, playlists and YouTube Music, watched together in sync" width="260"></a>
 </p>
 
-<p align="center"><sub><b>Feature reel</b> (49 s): movies, YouTube and YouTube Music together, rooms, phone and PC &nbsp;·&nbsp; <b>Launch video</b> (20 s). Click a picture to play the video.</sub></p>
+<p align="center"><sub><b>Feature reel</b> (49 s): movies, YouTube and YouTube Music together, private rooms, phone and PC. Click the picture to play the video.</sub></p>
 
 ## Watch together in a CineTab room
 
@@ -189,7 +187,7 @@ For a source map and implementation guide covering playback paths, responsive pl
 | `package.json`, `CHANGELOG.md` | Version number and release history |
 | `.github/workflows/release.yml` | Publishes a GitHub Release for each version tag |
 | `robots.txt`, `sitemap.xml`, `og-image.png`, `manifest.webmanifest`, `404.html` | Search engines, link previews, install as an app, missing pages |
-| `media/` | Feature reel and launch video (MP4) with their poster images, shown in this README |
+| `media/` | Feature reel (MP4) and its poster image, shown in this README |
 
 ## Run locally
 
